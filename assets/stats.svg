@@ -47,7 +47,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Contributions</text>
-    <text x="14" y="58" class="num">323</text>
+    <text x="14" y="58" class="num">340</text>
     <text x="14" y="80" class="sub">Year-to-date</text>
   </g>
 
@@ -56,7 +56,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Commits</text>
-    <text x="14" y="58" class="num">226</text>
+    <text x="14" y="58" class="num">243</text>
     <text x="14" y="80" class="sub">Direct code pushes</text>
   </g>
 
@@ -75,7 +75,7 @@
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Repositories</text>
     <text x="14" y="58" class="num">53</text>
-    <text x="14" y="80" class="sub">28 stars earned</text>
+    <text x="14" y="80" class="sub">29 stars earned</text>
   </g>
 
   <!-- Col 5: Top Stack -->
@@ -95,8 +95,8 @@
     </g>
 
     <!-- Language Proportion Bar -->
-    <rect x="14" y="86" width="68" height="4" rx="2" fill="#00ADD8"/>
-    <rect x="82" y="86" width="29" height="4" fill="#3178c6"/>
-    <rect x="111" y="86" width="21" height="4" rx="2" fill="#f1e05a"/>
+    <rect x="14" y="86" width="67" height="4" rx="2" fill="#00ADD8"/>
+    <rect x="81" y="86" width="29" height="4" fill="#3178c6"/>
+    <rect x="110" y="86" width="22" height="4" rx="2" fill="#f1e05a"/>
   </g>
 </svg>
