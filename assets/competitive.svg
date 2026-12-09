@@ -55,8 +55,8 @@
     <rect x="0" y="0" width="254" height="80" rx="6" fill="url(#cp-cell)" stroke="url(#cp-cell-edge)"/>
     <line x1="6" y1="1" x2="248" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="16" y="24" class="platform">LeetCode · orthodoxcoder</text>
-    <text x="16" y="54" class="rating">209</text>
-    <text x="16" y="71" class="detail">139 easy · 63 medium · 7 hard</text>
+    <text x="16" y="54" class="rating">210</text>
+    <text x="16" y="71" class="detail">139 easy · 64 medium · 7 hard</text>
   </g>
 
   <!-- Col 3: CodeChef -->

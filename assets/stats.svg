@@ -47,7 +47,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Contributions</text>
-    <text x="14" y="58" class="num">721</text>
+    <text x="14" y="58" class="num">730</text>
     <text x="14" y="80" class="sub">Year-to-date</text>
   </g>
 
@@ -56,7 +56,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Commits</text>
-    <text x="14" y="58" class="num">246</text>
+    <text x="14" y="58" class="num">250</text>
     <text x="14" y="80" class="sub">Direct code pushes</text>
   </g>
 
