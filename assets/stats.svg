@@ -47,7 +47,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Contributions</text>
-    <text x="14" y="58" class="num">740</text>
+    <text x="14" y="58" class="num">746</text>
     <text x="14" y="80" class="sub">Year-to-date</text>
   </g>
 
@@ -56,7 +56,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Commits</text>
-    <text x="14" y="58" class="num">251</text>
+    <text x="14" y="58" class="num">252</text>
     <text x="14" y="80" class="sub">Direct code pushes</text>
   </g>
 
@@ -65,7 +65,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Pull requests</text>
-    <text x="14" y="58" class="num">46</text>
+    <text x="14" y="58" class="num">47</text>
     <text x="14" y="80" class="sub">20 merged</text>
   </g>
 
@@ -74,7 +74,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Repositories</text>
-    <text x="14" y="58" class="num">55</text>
+    <text x="14" y="58" class="num">57</text>
     <text x="14" y="80" class="sub">29 stars earned</text>
   </g>
 
@@ -85,18 +85,18 @@
     <text x="14" y="24" class="lbl">Top languages</text>
     <g transform="translate(14, 34)">
       <circle cx="4" cy="6" r="3.5" fill="#00ADD8"/>
-      <text x="12" y="9" class="lang-item">Go <tspan class="lang-pct">58%</tspan></text>
+      <text x="12" y="9" class="lang-item">Go <tspan class="lang-pct">55%</tspan></text>
       
       <circle cx="4" cy="22" r="3.5" fill="#3178c6"/>
-      <text x="12" y="25" class="lang-item">TypeScript <tspan class="lang-pct">25%</tspan></text>
+      <text x="12" y="25" class="lang-item">TypeScript <tspan class="lang-pct">29%</tspan></text>
 
       <circle cx="4" cy="38" r="3.5" fill="#f1e05a"/>
-      <text x="12" y="41" class="lang-item">JavaScript <tspan class="lang-pct">12%</tspan></text>
+      <text x="12" y="41" class="lang-item">JavaScript <tspan class="lang-pct">11%</tspan></text>
     </g>
 
     <!-- Language Proportion Bar -->
-    <rect x="14" y="86" width="67" height="4" rx="2" fill="#00ADD8"/>
-    <rect x="81" y="86" width="29" height="4" fill="#3178c6"/>
-    <rect x="110" y="86" width="22" height="4" rx="2" fill="#f1e05a"/>
+    <rect x="14" y="86" width="64" height="4" rx="2" fill="#00ADD8"/>
+    <rect x="78" y="86" width="33" height="4" fill="#3178c6"/>
+    <rect x="111" y="86" width="21" height="4" rx="2" fill="#f1e05a"/>
   </g>
 </svg>
