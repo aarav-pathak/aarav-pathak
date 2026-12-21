@@ -47,7 +47,7 @@
     <rect x="0" y="0" width="148" height="104" rx="6" fill="url(#cell-glass)" stroke="url(#cell-edge)"/>
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Contributions</text>
-    <text x="14" y="58" class="num">827</text>
+    <text x="14" y="58" class="num">829</text>
     <text x="14" y="80" class="sub">Year-to-date</text>
   </g>
 
@@ -85,18 +85,18 @@
     <text x="14" y="24" class="lbl">Top languages</text>
     <g transform="translate(14, 34)">
       <circle cx="4" cy="6" r="3.5" fill="#00ADD8"/>
-      <text x="12" y="9" class="lang-item">Go <tspan class="lang-pct">54%</tspan></text>
+      <text x="12" y="9" class="lang-item">Go <tspan class="lang-pct">53%</tspan></text>
       
       <circle cx="4" cy="22" r="3.5" fill="#3178c6"/>
-      <text x="12" y="25" class="lang-item">TypeScript <tspan class="lang-pct">29%</tspan></text>
+      <text x="12" y="25" class="lang-item">TypeScript <tspan class="lang-pct">28%</tspan></text>
 
       <circle cx="4" cy="38" r="3.5" fill="#f1e05a"/>
-      <text x="12" y="41" class="lang-item">JavaScript <tspan class="lang-pct">11%</tspan></text>
+      <text x="12" y="41" class="lang-item">JavaScript <tspan class="lang-pct">13%</tspan></text>
     </g>
 
     <!-- Language Proportion Bar -->
-    <rect x="14" y="86" width="63" height="4" rx="2" fill="#00ADD8"/>
-    <rect x="77" y="86" width="33" height="4" fill="#3178c6"/>
-    <rect x="110" y="86" width="22" height="4" rx="2" fill="#f1e05a"/>
+    <rect x="14" y="86" width="62" height="4" rx="2" fill="#00ADD8"/>
+    <rect x="76" y="86" width="33" height="4" fill="#3178c6"/>
+    <rect x="109" y="86" width="23" height="4" rx="2" fill="#f1e05a"/>
   </g>
 </svg>
