@@ -66,7 +66,7 @@
     <line x1="6" y1="1" x2="142" y2="1" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     <text x="14" y="24" class="lbl">Pull requests</text>
     <text x="14" y="58" class="num">55</text>
-    <text x="14" y="80" class="sub">27 merged</text>
+    <text x="14" y="80" class="sub">28 merged</text>
   </g>
 
   <!-- Col 4: Repositories -->
